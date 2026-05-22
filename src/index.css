@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-deep-anchor: #0F172A;
+  --color-panel-white: #FFFFFF;
+  --color-signal-orange: #EC5E2A;
+  --color-orange-press: #C54315;
+  --color-focus-tint: #FFF1EB;
+  --color-ink-primary: #1E293B;
+  --color-ink-secondary: #64748B;
+  --color-data-success: #10B981;
+  --color-data-warning: #F59E0B;
+  --color-data-risk: #EF4444;
+}
+
+.creator-mode-active {
+  zoom: 1.15;
+}
+/* Firefox fallback for zoom */
+@-moz-document url-prefix() {
+  .creator-mode-active {
+    transform: scale(1.15);
+    transform-origin: top left;
+    width: 86.95%;
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
